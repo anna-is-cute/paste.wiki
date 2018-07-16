@@ -51,12 +51,13 @@ It is important to note that all supplied passwords, secret keys, and plaintext 
 
 When decrypting via the web UI, having to provide the password for every request would be tedious. The password provided on the web UI, once verified, is stored in an encrypted, authenticated cookie. The cookie is only readable by the server.
 
-The cookie is marked as `Secure`, `HttpOnly`, `SameSite`, and it is `Path`-constrained. This means the following:
+The cookie is marked as `Secure`, `HttpOnly`, `SameSite`, it is `Path`-constrained, and it has an expiration date. This means the following:
 
 - The cookie will only be served over secure connections (HTTPS)
 - The cookie will only be sent in HTTP headers, never accessible via JavaScript.
 - The cookie will only be sent in requests from the server to the server, never from the server to another server or from another server to the server.
 - The cookie will only be sent to the specific paste it is intended for.
+- The cookie will expire 15 minutes after the last request made to the encrypted paste via the web UI.
 
 The server has two methods of cookie encryption: a static secret key or a random secret key.
 
