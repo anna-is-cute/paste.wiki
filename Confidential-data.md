@@ -36,10 +36,10 @@ You can use a passphrase with GPG (symmetric key encryption) to encrypt confiden
 
 ```shell
 # ASCII armour
-gpg --encrypt --armour --symmetric --recipient joe@schm.oe
+echo This is my dirty secret | gpg --encrypt --armour --symmetric --recipient joe@schm.oe
 
 # base64
-gpg --encrypt --symmetric --recipient joe@schm.oe | openssl base64 -A
+echo This is my dirty secret | gpg --encrypt --symmetric --recipient joe@schm.oe | openssl base64 -A
 ```
 
 GPG will prompt you for a passphrase.
