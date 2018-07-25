@@ -2,7 +2,7 @@ Expiring pastes are pastes that will self-destruct at a set date and time.
 
 ## Security
 
-When an expiring paste reaches its expiration date, it will be deleted. First, it will be removed from the database, and then it will be removed from the disk. It is *conceivable* (but not likely) that the data could be recovered using a forensic tool, so if you are storing sensitive data, please consider using PGP or similar, or wait for encrypted pastes.
+When an expiring paste reaches its expiration date, it will be deleted. First, it will be removed from the database, and then it will be removed from the disk. It is *conceivable* (but not likely) that the data could be recovered using a forensic tool, so if you are storing sensitive data, please consider using PGP or similar.
 
 ## Precision
 
