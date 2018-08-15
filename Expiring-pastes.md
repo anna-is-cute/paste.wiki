@@ -8,4 +8,4 @@ When an expiring paste reaches its expiration date, it will be deleted. First, i
 
 Expiration dates are handled by Sidekiq. When an expiring paste is created, a [scheduled Sidekiq job](https://github.com/mperham/sidekiq/wiki/Scheduled-Jobs) is created to delete the paste at its expiration time. Note that Sidekiq's scheduled jobs are checked every five seconds (as of the writing of this article), so there may be a small delay before the paste is deleted.
 
-Note also that, although second-based expiration dates are not able to be specified on the web UI, the API allows second-specific expiration dates if necessary.
+Note also that, although second-based expiration dates are not able to be specified on the web UI in some browsers, the API allows second-specific expiration dates if necessary.
